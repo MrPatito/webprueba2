@@ -1,6 +1,6 @@
 // IMPORTANT: Replace with your actual Gemini API Key
 // You can get a key from Google AI Studio: https://aistudio.google.com/app/apikey
-export const GEMINI_API_KEY = "AIzaSyBm-pH58OYNuvpAkWlA5dYEpUoOTbQ6oQE";
+export const GEMINI_API_KEY = "Google API key";
 
 export const AI_SYSTEM_INSTRUCTION = `
 Eres el Ingeniero virtual de HidroRima.
